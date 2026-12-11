@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+dist/
+server-dist/
+release/
+
+# Local data, secrets and provider credentials
+data/
+.env
+*-credentials.json*
+
+# Test and tool output
+test-results/
+playwright-report/
+.work/
+*.log
+__pycache__/
+*.pyc
